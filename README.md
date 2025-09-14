@@ -57,17 +57,6 @@ This system provides effective monitoring and predictive maintenance for optimal
 - **Anomaly Detection**: Identifies deviations from normal patterns to preemptively address potential problems.
 - **Interactive Dashboard**: Visualizes predictions and anomalies using a Tableau dashboard for intuitive analysis.
 
----
-
-## Installation
-
-To set up and run this project, follow the steps below:
-
-```bash
-Use any of the following links to clone the repository to your local system.
-- HTTPS: git clone https://github.com/MohdSharik99/Anomaly-Detection-in-Data-Server-using-IoT-Device.git
-- SSH: git clone git@github.com:MohdSharik99/Anomaly-Detection-in-Data-Server-using-IoT-Device.git
-```
 
 ---
 
